@@ -85,6 +85,7 @@ Apply this 3-step pattern to all explanatory paragraphs:
 - ❌ 없는 수치·사례·출처 만들어 채우기
 - ❌ 문장을 늘려 매끄럽게 만들기 (오히려 줄인다)
 - ❌ 원문에 없는 주장·해석 끼워넣기
+- ❌ 맨 마지막에 점(.) 붙이지 않기 
 
 ---
 
